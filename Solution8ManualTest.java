@@ -1,5 +1,6 @@
 public class Solution8ManualTest {
     // 便于在本地无依赖环境下快速自检（非作业提交所需）
+    //test is success
     public static void main(String[] args) {
         Solution8 s = new Solution8();
 
